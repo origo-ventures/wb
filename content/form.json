@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "method": "script",
-  "scriptUrl": "https://script.google.com/macros/s/AKfycbxNGVLXjd6n07xi8uWSp3XweCAL4QxtkHd7P-V7IPk099y2pPRZ-utix4tTdOTRlZDI/exec",
+  "scriptUrl": "https://script.google.com/macros/s/AKfycby2p1be7yxUXGW2RmFgfRGKnNoh-BzkysQOSN13J67gul4oKgbqFo848eK-copPDQw27Q/exec",
   "layout": "single",
   "look": "underline",
   "successStyle": "inline",
@@ -25,7 +25,7 @@
     {
       "label": "Phone Number",
       "type": "tel",
-      "required": false,
+      "required": true,
       "width": "full",
       "placeholder": "+880...",
       "options": []
@@ -33,7 +33,7 @@
     {
       "label": "Subject",
       "type": "text",
-      "required": false,
+      "required": true,
       "width": "full",
       "placeholder": "How can we help?",
       "options": []
@@ -52,7 +52,7 @@
   "successTitle": "Thank you!",
   "successText": "Thank you! Your message has been sent.",
   "errorText": "We could not confirm that your message was delivered. Please try again, or contact us directly.",
-  "consentOn": false,
+  "consentOn": true,
   "consentText": "I agree to be contacted about my enquiry.",
   "whatsappFallback": true,
   "debug": false
