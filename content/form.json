@@ -1,0 +1,59 @@
+{
+  "enabled": true,
+  "method": "script",
+  "scriptUrl": "https://script.google.com/macros/s/AKfycbxNGVLXjd6n07xi8uWSp3XweCAL4QxtkHd7P-V7IPk099y2pPRZ-utix4tTdOTRlZDI/exec",
+  "layout": "single",
+  "look": "underline",
+  "successStyle": "inline",
+  "fields": [
+    {
+      "label": "Full Name",
+      "type": "text",
+      "required": true,
+      "width": "full",
+      "placeholder": "Enter your name",
+      "options": []
+    },
+    {
+      "label": "Email Address",
+      "type": "email",
+      "required": true,
+      "width": "full",
+      "placeholder": "you@example.com",
+      "options": []
+    },
+    {
+      "label": "Phone Number",
+      "type": "tel",
+      "required": false,
+      "width": "full",
+      "placeholder": "+880...",
+      "options": []
+    },
+    {
+      "label": "Subject",
+      "type": "text",
+      "required": false,
+      "width": "full",
+      "placeholder": "How can we help?",
+      "options": []
+    },
+    {
+      "label": "Your Message",
+      "type": "textarea",
+      "required": true,
+      "width": "full",
+      "placeholder": "Write your message here...",
+      "options": []
+    }
+  ],
+  "submitText": "Send Enquiry",
+  "sendingText": "Sending...",
+  "successTitle": "Thank you!",
+  "successText": "Thank you! Your message has been sent.",
+  "errorText": "We could not confirm that your message was delivered. Please try again, or contact us directly.",
+  "consentOn": false,
+  "consentText": "I agree to be contacted about my enquiry.",
+  "whatsappFallback": true,
+  "debug": false
+}
