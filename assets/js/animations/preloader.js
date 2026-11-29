@@ -1,3 +1,4 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:cfefe0320622613ad09eb5ac */
 /* Brand preloader: monogram draws itself, then the curtain lifts. First visit per session, home page only.
    Failsafe timers guarantee the page is never left covered. */
 (function () {

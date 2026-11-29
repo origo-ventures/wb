@@ -1,6 +1,6 @@
 # Contact form setup
 
-Everything about the form (fields, texts, look, where messages go) is edited in the **Control Panel > Site > Contact form**.
+Everything about the form (fields, texts, look, where messages go, debug mode) is edited in the **Control Panel > Site > Contact form**. The default layout follows the Origo Ventures contact page: contact details on the left, one stacked column of underline fields on the right, a full-width button on phones and a short message under the form after sending.
 This guide connects the recommended delivery method: **Google Sheet + email** using a free Google Apps Script. Every enquiry is saved in a Google Sheet first, then emailed to you.
 
 ## 1. Create the sheet and paste the code (5 minutes)
@@ -24,11 +24,20 @@ This guide connects the recommended delivery method: **Google Sheet + email** us
 3. **Save to GitHub**. Wait for the rebuild.
 4. Open the Contact page, send a test message. A new row appears in the sheet (tab "Inquiries") and an email arrives.
 
+## Debug mode (to see whether the form works)
+
+1. Control Panel > Site > Contact form > tick **Debug mode** > Save to GitHub.
+2. Open the Contact page and send a test message. A dark log box appears under the form and lists every step: form checked, sent to Google, HTTP status, the script's answer, SUCCESS or FAILED. If something fails it also says the likely cause (wrong link, access not "Anyone", old deployment without doPost, Google returned a web page).
+3. The log never shows what the visitor typed.
+4. You can also test without saving anything by adding `?debug=1` to the address, for example `/contact.html?debug=1`.
+5. **Switch debug mode OFF before launch.** The Launch checklist reminds you.
+
 ## Important
 
 - **After every edit of Code.gs** you must publish a new version: **Deploy > Manage deployments > pencil icon > Version: New version > Deploy**. Otherwise Google keeps running the old code (the usual cause of "script function not found" or no emails).
 - The sheet columns follow the field names in the Control Panel. If you add a field, a new column is added automatically.
 - Gmail limits scripts to about 100 emails a day on a free account (about 1500 on Google Workspace). The auto-reply to visitors counts too; set `SEND_AUTOREPLY: false` if you expect many enquiries.
+- How it talks to Google: the form posts JSON as plain text to the script link and reads `{success, message}` back, the same way the Origo contact form does.
 - Spam protection: a hidden field bots fill in, a short wait before the first submit, a cooldown per visitor and a daily limit.
 - Other delivery methods (no Google account needed): **WhatsApp** opens WhatsApp with the message filled in; **Email** opens the visitor's own email app. These need a phone number / email in Site > Contact info, and the visitor must press Send themselves.
 

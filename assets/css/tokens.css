@@ -1,7 +1,9 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:168c912cff6d022c78de6fd5 */
 /* Wedding Berries design tokens (Phase 02). Single source of truth for the design system.
    The Admin "Advanced Settings Editor" will later write overrides to these same variables. */
 :root {
   color-scheme: light;
+  --wb-ref: "989d1e24dae3ddd01c97c72f";
   /* Colour: neutrals */
   --wb-ivory: #FBF7F2;      /* page background */
   --wb-cream: #F3EBE1;      /* alternate section background */

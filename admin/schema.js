@@ -1,3 +1,4 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:59e436224f5c77cd15a3a3b2 */
 /* Control Panel schema: every editable section, which content file it edits and which fields it shows.
    Field types: text, link, textarea, paras, tags, select, bool, date, color, image, images, group, list, sep, contrast. */
 (function () {
@@ -88,6 +89,7 @@
         SEP('Where do enquiries go?'),
         { key: 'method', label: 'Delivery method', type: 'select', def: 'script', options: { script: 'Google Sheet + email (Google Apps Script, recommended)', whatsapp: 'Open WhatsApp with the message (needs a phone number in Site > Contact info)', email: 'Open the visitor\u2019s email app (needs an email in Site > Contact info)' } },
         { key: 'scriptUrl', label: 'Google Apps Script link (ends with /exec)', type: 'link', ph: 'https://script.google.com/macros/s/\u2026/exec', hint: 'Only for "Google Sheet + email". Step-by-step guide: docs/contact-form-setup.md in your repository. Code to paste: apps-script/Code.gs.' },
+        TOG('debug', 'Debug mode: show a step-by-step test log under the form (turn OFF before launch)'),
         SEP('Look'),
         { key: 'layout', label: 'Layout', type: 'select', def: 'two', options: { two: 'Two columns (short fields side by side)', single: 'One column' } },
         { key: 'look', label: 'Field style', type: 'select', def: 'boxed', options: { boxed: 'Boxed fields', underline: 'Underline only' } },
@@ -99,9 +101,10 @@
             { key: 'width', label: 'Width (in two-column layout)', type: 'select', def: 'half', options: { half: 'Half', full: 'Full width' } },
             T('placeholder', 'Hint text inside the field (for a drop-down: the first, empty choice)'),
             { key: 'options', label: 'Choices for a drop-down (separate with commas)', type: 'tags' }] },
+        { key: 'successStyle', label: 'After a message is sent', type: 'select', def: 'inline', options: { inline: 'Show a short message under the form (like Origo)', panel: 'Replace the form with a "Thank you" box' } },
         SEP('Texts'),
         T('submitText', 'Send button text', 'Send enquiry'), T('sendingText', 'Text on the button while sending', 'Sending\u2026'),
-        T('successTitle', 'Success heading', 'Thank you!'), TA('successText', 'Success message', 3), TA('errorText', 'Message if sending fails', 3),
+        T('successTitle', 'Heading of the thank-you box (only for the box style)', 'Thank you!'), TA('successText', 'Success message', 3), TA('errorText', 'Message if sending fails', 3),
         SEP('Consent'),
         TOG('consentOn', 'Ask visitors to tick a consent box (recommended)'), T('consentText', 'Consent text'),
         TOG('whatsappFallback', 'If sending fails, offer a "Message us on WhatsApp" link (uses the number in Site > Contact info)')] },
@@ -125,7 +128,7 @@
 
   window.WB_SCHEMA = {
     SECTIONS: SECTIONS,
-    DEFAULTS: { 'form.json': {"enabled": true, "method": "script", "scriptUrl": "", "layout": "two", "look": "boxed", "fields": [{"label": "Your name", "type": "text", "required": true, "width": "half", "placeholder": "", "options": []}, {"label": "Email", "type": "email", "required": true, "width": "half", "placeholder": "", "options": []}, {"label": "Phone / WhatsApp", "type": "tel", "required": true, "width": "half", "placeholder": "", "options": []}, {"label": "Event date", "type": "date", "required": false, "width": "half", "placeholder": "", "options": []}, {"label": "Subject", "type": "select", "required": false, "width": "full", "placeholder": "Choose one", "options": ["Wedding", "Engagement", "Reception", "Other"]}, {"label": "Message", "type": "textarea", "required": true, "width": "full", "placeholder": "Tell us about your day", "options": []}], "submitText": "Send enquiry", "sendingText": "Sending…", "successTitle": "Thank you!", "successText": "Your message has been sent. We will get back to you soon.", "errorText": "We could not send your message. Please try again in a moment.", "consentOn": true, "consentText": "I agree to be contacted about my enquiry.", "whatsappFallback": true} },
+    DEFAULTS: { 'form.json': {"enabled": true, "method": "script", "scriptUrl": "", "layout": "single", "look": "underline", "successStyle": "inline", "fields": [{"label": "Full Name", "type": "text", "required": true, "width": "full", "placeholder": "Enter your name", "options": []}, {"label": "Email Address", "type": "email", "required": true, "width": "full", "placeholder": "you@example.com", "options": []}, {"label": "Phone Number", "type": "tel", "required": false, "width": "full", "placeholder": "+880...", "options": []}, {"label": "Subject", "type": "text", "required": false, "width": "full", "placeholder": "How can we help?", "options": []}, {"label": "Your Message", "type": "textarea", "required": true, "width": "full", "placeholder": "Write your message here...", "options": []}], "submitText": "Send Enquiry", "sendingText": "Sending...", "successTitle": "Thank you!", "successText": "Thank you! Your message has been sent.", "errorText": "We could not confirm that your message was delivered. Please try again, or contact us directly.", "consentOn": false, "consentText": "I agree to be contacted about my enquiry.", "whatsappFallback": true, "debug": false} },
     FILES: ['site.json', 'pages.json', 'services.json', 'projects.json', 'team.json', 'testimonials.json', 'faq.json', 'design.json', 'form.json'],
     PAGES: [['index.html', 'Home'], ['about.html', 'About'], ['services.html', 'Services'], ['portfolio.html', 'Portfolio'], ['team.html', 'Team'], ['testimonials.html', 'Testimonials'], ['contact.html', 'Contact'], ['faq.html', 'FAQ']]
   };

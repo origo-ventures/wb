@@ -1,3 +1,4 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:4149a561293cb0c0bc9563c6 */
 /* Reset, typography and layout primitives */
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: var(--header-h); }

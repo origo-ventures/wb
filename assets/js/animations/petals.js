@@ -1,3 +1,4 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:f527fa152b3642d860074eca */
 /* Falling rose petals on canvas. Add data-petals to any positioned container.
    Pauses when off-screen or tab hidden; skipped entirely for reduced motion. */
 (function () {

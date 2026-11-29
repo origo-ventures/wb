@@ -7,7 +7,8 @@ Static website for GitHub Pages (domain: weddingberriesbd.com) with an all-in-on
 ```
 content/*.json     all text, photos paths and design settings (edited by the Control Panel)
 tools/build_site.py  builds the static pages from content/*.json
-admin/             the Control Panel (login + editors, one commit per save)
+admin/             the Control Panel (login, burger menu, editors, one commit per save)
+apps-script/Code.gs  backend for the contact form (Google Apps Script), see docs/contact-form-setup.md
 assets/            CSS, JS, images
 .github/workflows/deploy.yml   rebuilds and publishes the site after every commit
 ```
@@ -24,6 +25,10 @@ assets/            CSS, JS, images
 4. Create a fine-grained **access token**: GitHub Settings > Developer settings > Personal access tokens > Fine-grained tokens. Repository access: only this repository. Permissions: **Contents: Read and write** (optional: Actions: Read-only to see build status).
 5. Open `/admin/` on your site, enter username, repository, branch (`main`) and the token.
 6. Custom domain: Settings > Pages > Custom domain. Do this only when you are ready for weddingberriesbd.com to switch to this site (it replaces whatever the domain serves now).
+
+## If saved changes do not show on the website
+
+Open the Control Panel > Tools > **Setup check**. The usual causes: the `.github/workflows/deploy.yml` file was not uploaded (hidden folder), Pages source is not "GitHub Actions", or you are looking at the old domain instead of the github.io address.
 
 ## Control Panel
 

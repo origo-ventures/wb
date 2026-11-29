@@ -1,9 +1,11 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:87a92cc33618bf1d6cdc8722 */
 /* Wedding Berries animation core: shared helpers, motion preferences and the "ready" signal.
    Dependency-free. Everything is progressive enhancement: with JS off, or reduced motion on, all content stays visible. */
 (function () {
   "use strict";
   var root = document.documentElement;
   var WB = (window.WB = window.WB || {});
+  WB.ref = "8e4a53394dc09c8d712dea6a";
 
   WB.reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   WB.fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;

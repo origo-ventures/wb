@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:68407ba0bacca9a0767b5d6c
 """Generates soft botanical placeholder images (SVG, no text) so layouts, gallery and lightbox can be built before real photos exist.
 Replace with real photographs via the Admin panel later."""
 import math, pathlib, random

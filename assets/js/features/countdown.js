@@ -1,3 +1,4 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:6372c7f8955708b5e33143b5 */
 /* "Your wedding countdown": visitor picks a date, sees a live countdown.
    The chosen date is remembered in this browser only (try/catch: storage can be unavailable). */
 (function () {

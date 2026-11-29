@@ -1,3 +1,4 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:de5353de4c3fa13e9b2edf83 */
 /* Delight layer: soft custom cursor, magnetic buttons, 3D tilt, petal burst on click.
    Pointer-precise devices only; skipped for reduced motion. */
 (function () {

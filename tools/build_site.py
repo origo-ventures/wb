@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:5e24ad5331ca757a842238c1
 """Wedding Berries site generator.
 
 Reads  content/*.json  (edited by the Control Panel)  and writes the static site to an output folder.
@@ -11,6 +12,12 @@ import argparse, colorsys, html, json, pathlib, re, shutil, sys, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOMAIN = "https://weddingberriesbd.com"
+AUTHOR = "Raisur Rahman Maruf - IT"
+REF_TOP = "4259e1f6b07e138039f18828"
+REF_ATTR = "8d572429db68163a157b5d59"
+REF_END = "74b540128da08526f9542d51"
+REF_MAP = "ae563e7f50bc0c70523c4238"
+REF_CSS = "25099eb70eef3205bdb43f69"
 
 # ---------------------------------------------------------------- helpers
 def load(name, default):
@@ -322,7 +329,8 @@ def page(file, title, desc, body, *, noindex=False, preload=False, features=(), 
     preload = preload and FX.get("preloader") is not False
     attrs = ((f' data-preload data-preload-ms="{PRELOAD_MS.get(FX.get("preloaderLength"), 2700)}"') if preload else "") + (f' data-fx="{FX_FLAGS}"' if FX_FLAGS else "")
     return f'''<!DOCTYPE html>
-<html lang="en"{attrs}>
+<!-- Developed by {AUTHOR} | ref:{REF_TOP} -->
+<html lang="en" data-r="{REF_ATTR}"{attrs}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -347,6 +355,7 @@ def page(file, title, desc, body, *, noindex=False, preload=False, features=(), 
 </main>
 {footer(prefix)}
 {whatsapp()}
+<!-- ref:{REF_END} -->
 <script src="{prefix}config/site-config.js" defer></script>
 {scripts}</body>
 </html>
@@ -594,14 +603,16 @@ def render_form(c):
     submit = f.get("submitText") or "Send enquiry"
     fb = "1" if f.get("whatsappFallback", True) else "0"
     data = (f' data-wbform data-method="{method}" data-script="{e(url)}" data-wa="{e(wa)}" data-mail="{e(mail)}" data-sending="{e(f.get("sendingText") or "Sending…")}" '
-            f'data-error="{e(f.get("errorText") or "We could not send your message. Please try again in a moment.")}" data-fallback="{fb}"')
+            f'data-error="{e(f.get("errorText") or "We could not confirm that your message was delivered. Please try again, or contact us directly.")}" data-fallback="{fb}" '
+            f'data-success="{e(f.get("successText") or "Thank you! Your message has been sent.")}" data-style="{"panel" if f.get("successStyle") == "panel" else "inline"}" '
+            f'data-phone="{e(CONTACT.get("phone") if real(CONTACT.get("phone")) else "")}"' + (' data-debug="1"' if f.get("debug") else ""))
     cls = f'wbform wbform--{"two" if two else "single"} wbform--{"underline" if f.get("look") == "underline" else "boxed"}'
     has_req = any(x.get("required") for x in fields) or f.get("consentOn", True)
     form = (f'<form class="{cls}"{data} novalidate><div class="wbform__grid">{"".join(parts)}{consent}</div>'
             f'<div class="wbhp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>'
             + ('<p class="wbform__req"><span class="req" aria-hidden="true">*</span> required</p>' if has_req else "")
             + f'<button class="btn" type="submit">{e(submit)}</button><div class="wbform__status" role="status" aria-live="polite"></div></form>')
-    done = (f'<div class="wbform__done" hidden tabindex="-1"><div class="wbform__tick" aria-hidden="true"></div><h3>{e(f.get("successTitle") or "Thank you!")}</h3>'
+    done = "" if f.get("successStyle") != "panel" else (f'<div class="wbform__done" hidden tabindex="-1"><div class="wbform__tick" aria-hidden="true"></div><h3>{e(f.get("successTitle") or "Thank you!")}</h3>'
             f'<p>{e(f.get("successText") or "Your message has been sent.")}</p><button class="btn btn--ghost" type="button" data-wbform-again>Send another message</button></div>')
     return head + form + done
 
@@ -610,7 +621,7 @@ def build_contact():
     def row(label, value, href=""):
         if not real(value): return ""
         v = f'<a href="{e(href)}">{e(value)}</a>' if href else e(value)
-        return f'<p><span class="contact-label">{label}</span>{v}</p>'
+        return f'<div class="contact-block"><span class="contact-label">{label}</span><p>{v}</p></div>'
     lines.append(row("Email", CONTACT.get("email"), "mailto:" + (CONTACT.get("email") or "")))
     lines.append(row("Phone / WhatsApp", CONTACT.get("phone"), "tel:" + re.sub(r"[^0-9+]", "", CONTACT.get("phone") or "")))
     lines.append(row("Studio", CONTACT.get("address"), link(CONTACT.get("mapLink"), "")))
@@ -620,7 +631,7 @@ def build_contact():
         mp = f'<div class="map" data-anim="fade-up"><iframe title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q={urllib.parse.quote(CONTACT["mapQuery"])}&amp;output=embed"></iframe></div>'
     body = page_hero(c.get("eyebrow"), c.get("title"), c.get("lead"))
     body += f'''<section class="section"><div class="container"><div class="split split--form" style="align-items:start">
-  <div class="stack" data-anim="fade-up"><h2>{e(c.get("directTitle"))}</h2>{"".join(lines)}</div>
+  <div class="contact-info" data-anim="fade-up"><h2>{e(c.get("directTitle"))}</h2>{"".join(lines)}</div>
   <div class="stack wbform-wrap" data-anim="fade-up" data-delay="0.15">{render_form(c)}</div></div>{mp}</div></section>'''
     add("contact.html", "Contact", c.get("lead") or "Contact " + BRAND, body, features=("contact-form",))
 
@@ -668,11 +679,11 @@ def main():
         (out / fn).write_text(html_, encoding="utf-8")
     for d in ("assets", "config", "admin"):
         if (ROOT / d).exists(): shutil.copytree(ROOT / d, out / d, dirs_exist_ok=True)
-    (out / "assets" / "css" / "design.generated.css").write_text("/* Generated from content/design.json. Do not edit. */\n" + DESIGN_CSS, encoding="utf-8")
+    (out / "assets" / "css" / "design.generated.css").write_text(f"/*! Wedding Berries - Developed by {AUTHOR} - ref:{REF_CSS} */\n/* Built from content/design.json. */\n" + DESIGN_CSS, encoding="utf-8")
     urls = [f for f in OUT_PAGES if f != "404.html"]
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{DOMAIN}/{'' if f == 'index.html' else f}</loc></url>\n" for f in urls) + "</urlset>\n"
+    sm = '<?xml version="1.0" encoding="UTF-8"?>\n' + f'<!-- ref:{REF_MAP} -->\n' + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{DOMAIN}/{'' if f == 'index.html' else f}</loc></url>\n" for f in urls) + "</urlset>\n"
     (out / "sitemap.xml").write_text(sm, encoding="utf-8")
-    (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: {DOMAIN}/sitemap.xml\n", encoding="utf-8")
+    (out / "robots.txt").write_text(f"# ref:{REF_MAP}\nUser-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: {DOMAIN}/sitemap.xml\n", encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
     ph = placeholders()
     print(f"Built {len(OUT_PAGES)} pages into {out.relative_to(ROOT) if ROOT in out.parents else out}")

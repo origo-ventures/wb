@@ -1,3 +1,4 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:f0dae790e46da51428e5ffa0 */
 /**
  * Wedding Berries: contact form endpoint (Google Apps Script web app).
  *
@@ -23,18 +24,20 @@ var CONFIG = {
   MAX_FIELD_LENGTH: 4000
 };
 
+var BUILD_ = '1a27ac3a6a025401ec45a5fa';
+
 function doGet() {
   return ContentService.createTextOutput(CONFIG.SITE_NAME + ' contact form endpoint is running.');
 }
 
+/* The website posts JSON as text/plain (no CORS pre-flight) and reads {success, message} back. */
 function doPost(e) {
-  var p = (e && e.parameter) || {};
-  var id = String(p._id || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
   try {
-    if (p.website) return reply_('ok', id);                                  // honeypot filled: pretend success, store nothing
+    var p = parseBody_(e);
+    if (p.website) return json_(true, 'Thank you! Your message has been sent.');      // honeypot filled: pretend success, store nothing
     var fields = clean_(p);
     var keys = Object.keys(fields);
-    if (!keys.length) return reply_('err', id, 'Please fill in the form.');
+    if (!keys.length) return json_(false, 'Please fill in the form.');
     var email = findEmail_(fields);
     var who = (email || fields[keys[0]] || '').toLowerCase().slice(0, 80);
 
@@ -43,11 +46,11 @@ function doPost(e) {
     try {
       var cache = CacheService.getScriptCache();
       var ck = 'cd_' + Utilities.base64EncodeWebSafe(who).slice(0, 60);
-      if (cache.get(ck)) return reply_('err', id, 'Please wait a minute before sending another message.');
+      if (cache.get(ck)) return json_(false, 'Please wait a minute before sending another message.');
       var props = PropertiesService.getScriptProperties();
       var day = Utilities.formatDate(new Date(), Session.getScriptTimeZone() || 'UTC', 'yyyy-MM-dd');
       var counter = props.getProperty('day') === day ? parseInt(props.getProperty('count') || '0', 10) : 0;
-      if (counter >= CONFIG.DAILY_LIMIT) return reply_('err', id, 'We are receiving a lot of messages right now. Please try again later.');
+      if (counter >= CONFIG.DAILY_LIMIT) return json_(false, 'We are receiving a lot of messages right now. Please try again later.');
       saveRow_(fields, p._page);
       props.setProperty('day', day); props.setProperty('count', String(counter + 1));
       cache.put(ck, '1', CONFIG.COOLDOWN_SECONDS);
@@ -57,18 +60,25 @@ function doPost(e) {
 
     try { notify_(fields, email, p._page); } catch (err) { console.error('notify failed: ' + err); }       // a mail problem must never lose the saved row
     try { autoreply_(email); } catch (err2) { console.error('autoreply failed: ' + err2); }
-    return reply_('ok', id);
+    return json_(true, 'Thank you! Your message has been sent.');
   } catch (err3) {
     console.error(err3);
-    return reply_('err', id, 'Something went wrong. Please try again later.');
+    return json_(false, 'Something went wrong. Please try again later.');
   }
 }
 
 /* ---------------- helpers ---------------- */
-function reply_(status, id, msg) {
-  var payload = JSON.stringify({ wb: status, id: id, msg: msg || '' }).replace(/</g, '\\u003c');
-  return HtmlService.createHtmlOutput('<!doctype html><meta charset="utf-8"><script>window.top.postMessage(' + payload + ',"*");</script>' + (status === 'ok' ? 'OK' : 'Error'))
-    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
+function parseBody_(e) {
+  var p = {};
+  if (e && e.postData && e.postData.contents) {
+    try { var o = JSON.parse(e.postData.contents); if (o && typeof o === 'object' && !Array.isArray(o)) p = o; } catch (x) { /* not JSON */ }
+  }
+  if (e && e.parameter) Object.keys(e.parameter).forEach(function (k) { if (!(k in p)) p[k] = e.parameter[k]; });   // also accepts a normal form post
+  return p;
+}
+
+function json_(ok, message) {
+  return ContentService.createTextOutput(JSON.stringify({ success: ok, message: message })).setMimeType(ContentService.MimeType.JSON);
 }
 
 function clean_(p) {

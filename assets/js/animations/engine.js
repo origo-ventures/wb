@@ -1,3 +1,4 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:4993ff98bc91d10cb5686737 */
 /* Wedding Berries animation engine.
    Scroll reveals, split-text, counters, parallax, scroll progress, smart header, marquee velocity,
    timeline, page transitions. One shared rAF-throttled scroll handler keeps it light. */
@@ -5,6 +6,7 @@
   "use strict";
   var WB = window.WB;
   if (!WB) return;
+  WB.rev = "9fcc0f40fdc9aba30f896e86";
   var root = document.documentElement;
   var qsa = WB.qsa;
   var animOn = root.classList.contains("js-anim") && !WB.reduce;

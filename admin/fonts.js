@@ -1,3 +1,4 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:1402e1818e644df845447688 */
 /* Curated Google Fonts offered by the Control Panel and checked by tools/build_site.py.
    n = family name, c = kind (used for the fallback font), w = weights requested, i = has a real italic. */
 window.WB_FONTS = [

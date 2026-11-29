@@ -1,9 +1,12 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:8185ce57e7bba2c416d13a87 */
 /* Wedding Berries Control Panel.
    Edits content/*.json in the GitHub repository (one commit per save); GitHub Actions then rebuilds and publishes the site.
    No inline scripts, no innerHTML with data: the page runs under a strict Content-Security-Policy because it handles an access token. */
 (function () {
   'use strict';
   var API = 'https://api.github.com';
+  var BUILD = '3c147e4aea0b6c0709d65c96';
+  window.__wbp = BUILD;
   var CFG_KEY = 'wb_control_cfg';
   var SCHEMA = window.WB_SCHEMA, SECTIONS = SCHEMA.SECTIONS;
   var app = document.getElementById('app');
@@ -620,6 +623,7 @@
     var checks = [
       ['Email address is filled in', cd.email && !isPlaceholder(cd.email), 'contactinfo'], ['Phone number is filled in', cd.phone && !isPlaceholder(cd.phone), 'contactinfo'],
       ['The contact form can deliver messages', formReady(), 'contactform'],
+      ['Contact form debug mode is switched off', !((S.files['content/form.json'] || { data: {} }).data.debug), 'contactform'],
       ['At least one project is marked Featured', pj.some(function (p) { return p.featured; }), 'projects'], ['Privacy policy text is added', (lg.privacy || []).length > 0, 'legal'],
       ['Terms text is added', (lg.terms || []).length > 0, 'legal'], ['At least one social link is added', Object.keys(so).some(function (k) { return so[k]; }), 'social']
     ];

@@ -1,3 +1,4 @@
+/*! Wedding Berries - Developed by Raisur Rahman Maruf - IT - All rights reserved - ref:e88051ac4ec3e4b2753ccd13 */
 /* Feature components: wedding countdown, masonry gallery, filter chips, lightbox. */
 
 /* ---------- Countdown ---------- */
@@ -66,7 +67,7 @@
 .site-footer__social { margin-top: var(--space-2); }
 
 /* ---------- Contact form ---------- */
-@media (min-width: 900px) { .split--form { grid-template-columns: 1fr 1.6fr; } }
+@media (min-width: 900px) { .split--form { grid-template-columns: 1fr 1.1fr; gap: clamp(3rem, 7vw, 6.25rem); } }
 .wbform__grid { display: grid; grid-template-columns: 1fr; gap: 20px; margin-top: var(--space-3); }
 @media (min-width: 640px) { .wbform--two .wbform__grid { grid-template-columns: 1fr 1fr; } .wbform--two .wbfield--full { grid-column: 1 / -1; } }
 .wbfield { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
@@ -97,3 +98,19 @@
 .wbform[hidden] { display: none; }
 
 .team__name { font-size: var(--fs-h3); }
+
+/* ---------- Contact page: info blocks (same pattern as the Origo contact page) ---------- */
+.contact-info { display: grid; gap: 34px; align-content: start; }
+.contact-info h2 { margin-bottom: 0; }
+.contact-block .contact-label { display: block; font-size: 0.74rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--wb-rose-text); margin-bottom: 8px; }
+.contact-block p, .contact-block a { font-family: var(--font-display); font-size: clamp(1.25rem, 2.6vw, 1.9rem); line-height: 1.25; margin: 0; overflow-wrap: anywhere; color: var(--color-text); }
+.contact-block a { text-decoration-color: var(--wb-rose); text-underline-offset: 0.2em; }
+.contact-block a:hover { color: var(--wb-berry); }
+/* form details */
+.wbform .btn::after { content: "\2197"; font-size: 1.05em; margin-left: 0.2rem; }
+@media (max-width: 640px) { .wbform .btn { width: 100%; justify-content: space-between; min-height: 54px; } }
+.wbform__status.is-ok { color: #1F7A3D; }
+.wbform__status small.wbform__why { display: block; margin-top: 6px; opacity: 0.85; font-size: 0.8rem; }
+.wbform__debug { margin: var(--space-3) 0 0; padding: 12px 14px; background: #1b1418; color: #e9dfd6; font: 12.5px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; border-radius: var(--radius-md); border-left: 3px solid var(--wb-gold); }
+.wbform__debug::before { content: "DEBUG MODE (switch off in Control Panel before launch)"; display: block; color: var(--wb-gold); margin-bottom: 6px; letter-spacing: 0.08em; }
+.contact-block a { text-decoration-skip-ink: none; }
