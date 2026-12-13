@@ -60,7 +60,7 @@
         "label": "of journey"
       }
     ],
-    "showServices": true,
+    "showServices": false,
     "servicesEyebrow": "What we do",
     "servicesTitle": "Event Packages",
     "servicesLead": "",
@@ -81,8 +81,8 @@
     "eyebrow": "About us",
     "title": "Our story",
     "lead": "We don't just plan events. We build the stage for the most important moments of your life \n— and treat every one with the same devotion, whether it's fifty guests or five hundred.",
-    "storyEyebrow": "Who we are",
-    "storyTitle": "How Wedding Berries started",
+    "storyEyebrow": "Bangladesh's premium event atelier for those who insist on the extraordinary.",
+    "storyTitle": "About Wedding Berries",
     "story": [
       "Wedding Berries was founded by Nazmus Shams and Afsana Rahman, who spent years being the friends everyone asked to help plan their weddings — the ones who ended up managing the caterer, the stage design and the seating chart, unofficially, at every family event.",
       "What started as favours turned into a proper studio. Today we run full-scale weddings, Holud evenings, Akth and Nikah ceremonies, birthday celebrations and destination weddings for clients across Dhaka, Cox's Bazar and beyond — including our first international event, a boat celebration in the Gulf of Thailand.",
@@ -90,32 +90,24 @@
       "— Shams & Afsana Rahman, Founders"
     ],
     "image": "assets/images/uploads/pages/our-story__pmwxdy8ooegk.png",
-    "principlesEyebrow": "What makes us different",
-    "principlesTitle": "Our principles",
+    "principlesEyebrow": "How We Work With You",
+    "principlesTitle": "THE EXPERIENCE",
     "principles": [
       {
-        "title": "One planner, start to finish",
-        "text": "You get a single lead planner for the entire process — not a rotating cast handed off between departments."
+        "title": "Consultation",
+        "text": "We listen. To you, your family, your story and the way you want to feel on the day."
       },
       {
-        "title": "Ceremony-literate planning",
-        "text": "We know the order of a Gaye Holud, the flow of a Nikah and where a borrowed Western format doesn't quite fit — and plan accordingly."
+        "title": "Curation",
+        "text": "A bespoke creative direction: colour, mood, music, menu, every signature detail."
       },
       {
-        "title": "A vendor network built over years",
-        "text": "Florists, caterers, photographers and venues across Dhaka and Cox's Bazar that we've worked with — and trust — repeatedly."
+        "title": "Production",
+        "text": "Vendors, venue, logistics, we handle the entire orchestra so you can host, not manage."
       },
       {
-        "title": "Transparent, itemised budgets",
-        "text": "You see exactly what each vendor and service costs. No bundled mark-ups hidden inside a single \"décor\" line item."
-      },
-      {
-        "title": "Comfortable with international guests",
-        "text": "We regularly coordinate travel, permits and logistics for guests flying in from abroad — including our own destination events overseas."
-      },
-      {
-        "title": "A deliberately small roster",
-        "text": "We take on a limited number of events each season, so no wedding is squeezed between two others in the same weekend."
+        "title": "The Day",
+        "text": "A senior producer on-site. Calm, quiet command. You enjoy. We deliver."
       }
     ],
     "showTimeline": false,
@@ -145,35 +137,47 @@
     ]
   },
   "services": {
-    "eyebrow": "What we do",
+    "eyebrow": "What We Specialise In",
     "title": "Our services",
-    "lead": "Event management for every kind of celebration.\nFull wedding planning, single-ceremony coordination, or day-of management — scoped around what your event actually needs.",
+    "lead": "From the most intimate gatherings to grand-scale productions — our atelier handles every category of celebration with the same craftsmanship.",
     "processEyebrow": "How we work",
     "processTitle": "Our process",
     "process": [
       {
-        "title": "Wedding & Reception Design",
-        "text": "End-to-end wedding and reception planning — venue, stage design, catering, photography and a full day-of timeline, all managed by one lead planner."
+        "title": "Weddings",
+        "text": "The heart of our craft from holud to reception"
       },
       {
-        "title": "Holud (Gaye Holud)",
-        "text": "The turmeric ceremony, planned with the color, florals and staging it deserves — coordinated outfits, seating design and a run of show that keeps both families comfortable."
+        "title": "Holud Ceremonies",
+        "text": "Vibrant, joyful and rooted in tradition"
       },
       {
-        "title": "Akth & Nikah Ceremonies",
-        "text": "Nikah and Akth planning built around the ceremony's actual order — seating for both families, catering coordination, and a pace that never feels rushed."
+        "title": "Receptions",
+        "text": "Refined, elegant and beautifully orchestrated"
+      },
+      {
+        "title": "Kabin (Home)",
+        "text": "Intimate ceremonies in private settings"
+      },
+      {
+        "title": "Birthday Parties",
+        "text": "Personal milestones staged with charm"
+      },
+      {
+        "title": "Private Parties",
+        "text": "Anniversaries, reunions and milestone soirées"
       },
       {
         "title": "Destination Weddings",
-        "text": "Beach ceremonies in Cox's Bazar and destinations further afield, with travel, permits and on-the-ground vendor logistics managed from Dhaka to arrival."
+        "text": "Bespoke celebrations in Bangladesh, Thailand and beyond\n"
       },
       {
-        "title": "Birthday Celebrations",
-        "text": "Birthday celebrations from a child's first party to a golden anniversary — themed styling, entertainment booking and full-day coordination."
+        "title": "Corporate Events",
+        "text": "Polished, professional brand experiences"
       },
       {
-        "title": "Full Event Management",
-        "text": "Engagements, bridal showers, anniversaries and corporate socials — for any celebration that needs one calm, capable team running the details."
+        "title": "International Events",
+        "text": "Curated abroad with the same signature touch"
       }
     ]
   },
