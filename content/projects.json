@@ -1,49 +1,11 @@
 [
   {
-    "title": "Wedding Reception",
+    "title": "Wedding",
     "venue": "Dhaka",
     "date": "",
     "category": "Wedding",
     "featured": true,
-    "cover": "assets/images/uploads/projects/wedding-reception__pmwxeekgcwri.jpg",
-    "images": [
-      "assets/images/uploads/projects/the-rahman-reception__pmwxea2wcd8r.jpg",
-      "assets/images/uploads/projects/the-rahman-reception__pmwxeb0n7knd.jpg",
-      "assets/images/uploads/projects/the-rahman-reception__pmwxeb52tr4i.jpg",
-      "assets/images/uploads/projects/the-rahman-reception__pmwxebumt4fb.jpg",
-      "assets/images/uploads/projects/the-rahman-reception__pmwxec96dyuk.jpg",
-      "assets/images/uploads/projects/wedding-reception__pmwxedbvdoe4.jpg",
-      "assets/images/uploads/projects/wedding-reception__pmwxedlcpozb.jpg"
-    ],
-    "story": []
-  },
-  {
-    "title": "Gaye Holud",
-    "venue": "Dhaka",
-    "date": "",
-    "category": "Holud",
-    "featured": true,
-    "cover": "assets/images/uploads/projects/gaye-holud__pmwxef069n3p.jpg",
-    "images": [
-      "assets/images/uploads/projects/gaye-holud__pmwxega0ld00.jpg",
-      "assets/images/uploads/projects/gaye-holud__pmwxega29ffn.jpg",
-      "assets/images/uploads/projects/gaye-holud__pmwxega406xm.jpg",
-      "assets/images/uploads/projects/gaye-holud__pmwxega5bz4f.jpg",
-      "assets/images/uploads/projects/gaye-holud__pmwxega6skyb.jpg",
-      "assets/images/uploads/projects/gaye-holud__pmwxega9fodq.jpg",
-      "assets/images/uploads/projects/gaye-holud__pmwxegab17ps.jpg",
-      "assets/images/uploads/projects/gaye-holud__pmwxegacasvi.jpg",
-      "assets/images/uploads/projects/gaye-holud__pmwxegad26ru.jpg"
-    ],
-    "story": []
-  },
-  {
-    "title": "Akth & Nikah Gallery",
-    "venue": "Dhaka",
-    "date": "",
-    "category": "Akth & Nikah",
-    "featured": true,
-    "cover": "assets/images/uploads/projects/akth-nikah-gallery__pmwxet4bo1co.jpg",
+    "cover": "assets/images/uploads/projects/wedding__pmxlsdl4l9gd.jpg",
     "images": [
       "assets/images/uploads/projects/akth-nikah-gallery__pmwxeuqyt1j6.jpg",
       "assets/images/uploads/projects/akth-nikah-gallery__pmwxeur0m8ng.jpg",
@@ -58,26 +20,107 @@
       "assets/images/uploads/projects/akth-nikah-gallery__pmwxeurk2o3r.jpg",
       "assets/images/uploads/projects/akth-nikah-gallery__pmwxeurlnro5.jpg",
       "assets/images/uploads/projects/akth-nikah-gallery__pmwxeurn1v8j.jpg",
-      "assets/images/uploads/projects/akth-nikah-gallery__pmwxeurnt5if.jpg"
+      "assets/images/uploads/projects/akth-nikah-gallery__pmwxeurnt5if.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdz7v8ze.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdz9e4y7.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzbgw85.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzcyv23.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdze59i8.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzf3mwx.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzg6dkt.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzhe1hk.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzim4tp.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzj9yrf.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzkgp52.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzlp4dg.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzmqcc9.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzo0z2r.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzoe58f.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzp8n0j.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzpy5a7.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzr4z6f.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzrpawc.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzsekmc.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzt3hhs.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzuk0xk.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzv0xg1.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzv76q6.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzvdo57.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzw9z4c.jpg",
+      "assets/images/uploads/projects/wedding__pmxlsdzwz8uj.jpg"
     ],
     "story": [
       "A close-family Nikah, planned around ritual order and quiet elegance."
     ]
   },
   {
-    "title": "Sunset Vows on the Beach",
-    "venue": "Cox's Bazar",
+    "title": "Holud",
+    "venue": "Dhaka",
     "date": "",
-    "category": "Destination",
-    "featured": false,
-    "cover": "assets/images/placeholder-09.svg",
+    "category": "Holud",
+    "featured": true,
+    "cover": "assets/images/uploads/projects/gaye-holud__pmwxef069n3p.jpg",
     "images": [
-      "assets/images/placeholder-09.svg",
-      "assets/images/placeholder-01.svg",
-      "assets/images/placeholder-05.svg"
+      "assets/images/uploads/projects/holud__pmxls901mxh7.jpg",
+      "assets/images/uploads/projects/gaye-holud__pmwxega0ld00.jpg",
+      "assets/images/uploads/projects/holud__pmxls8zxfasp.jpg",
+      "assets/images/uploads/projects/gaye-holud__pmwxega29ffn.jpg",
+      "assets/images/uploads/projects/gaye-holud__pmwxega406xm.jpg",
+      "assets/images/uploads/projects/gaye-holud__pmwxega5bz4f.jpg",
+      "assets/images/uploads/projects/gaye-holud__pmwxega6skyb.jpg",
+      "assets/images/uploads/projects/gaye-holud__pmwxega9fodq.jpg",
+      "assets/images/uploads/projects/gaye-holud__pmwxegab17ps.jpg",
+      "assets/images/uploads/projects/holud__pmxls8zvgxy8.jpg",
+      "assets/images/uploads/projects/gaye-holud__pmwxegacasvi.jpg",
+      "assets/images/uploads/projects/gaye-holud__pmwxegad26ru.jpg",
+      "assets/images/uploads/projects/holud__pmxls8zzqa6o.jpg",
+      "assets/images/uploads/projects/holud__pmxls901bb7p.jpg",
+      "assets/images/uploads/projects/holud__pmxls903xk2e.jpg"
+    ],
+    "story": []
+  },
+  {
+    "title": "Reception",
+    "venue": "Dhaka",
+    "date": "",
+    "category": "Reception",
+    "featured": true,
+    "cover": "assets/images/uploads/projects/wedding-reception__pmwxeekgcwri.jpg",
+    "images": [
+      "assets/images/uploads/projects/wedding-reception__pmxls6v0aa23.jpg",
+      "assets/images/uploads/projects/the-rahman-reception__pmwxea2wcd8r.jpg",
+      "assets/images/uploads/projects/wedding-reception__pmwxedlcpozb.jpg",
+      "assets/images/uploads/projects/wedding-reception__pmxls6v1g7sg.jpg",
+      "assets/images/uploads/projects/the-rahman-reception__pmwxeb0n7knd.jpg",
+      "assets/images/uploads/projects/the-rahman-reception__pmwxeb52tr4i.jpg",
+      "assets/images/uploads/projects/the-rahman-reception__pmwxebumt4fb.jpg",
+      "assets/images/uploads/projects/the-rahman-reception__pmwxec96dyuk.jpg",
+      "assets/images/uploads/projects/wedding-reception__pmwxedbvdoe4.jpg",
+      "assets/images/uploads/projects/wedding-reception__pmxls6v0qtj9.jpg",
+      "assets/images/uploads/projects/wedding-reception__pmxls6v0z6oj.jpg",
+      "assets/images/uploads/projects/wedding-reception__pmxls6v18v8n.jpg"
+    ],
+    "story": []
+  },
+  {
+    "title": "Birthday",
+    "venue": "Dhaka",
+    "date": "",
+    "category": "Birthday",
+    "featured": false,
+    "cover": "assets/images/uploads/projects/birthday__pmxlsg0d9kbf.jpg",
+    "images": [
+      "assets/images/uploads/projects/birthday__pmxlsgare6cl.jpg",
+      "assets/images/uploads/projects/birthday__pmxlsgat3qyp.jpg",
+      "assets/images/uploads/projects/birthday__pmxlsgauh7zg.jpg",
+      "assets/images/uploads/projects/birthday__pmxlsgawbfkn.jpg",
+      "assets/images/uploads/projects/birthday__pmxlsgaxdd94.jpg",
+      "assets/images/uploads/projects/birthday__pmxlsgay7fuw.jpg",
+      "assets/images/uploads/projects/birthday__pmxlsgaz0kcw.jpg",
+      "assets/images/uploads/projects/birthday__pmxlsgb009gd.jpg"
     ],
     "story": [
-      "Ceremonies on the world's longest natural sea beach — florals, seating, and the tide as your backdrop."
+      "Personal milestones staged with charm."
     ]
   },
   {
@@ -86,39 +129,36 @@
     "date": "",
     "category": "Wedding",
     "featured": false,
-    "cover": "assets/images/placeholder-03.svg",
+    "cover": "assets/images/uploads/projects/a-traditional-bengali-wedding__pmxlsjh90we5.jpg",
     "images": [
-      "assets/images/placeholder-03.svg",
-      "assets/images/placeholder-08.svg",
-      "assets/images/placeholder-07.svg"
+      "assets/images/uploads/projects/a-traditional-bengali-wedding__pmxlsjq3rlmi.jpg",
+      "assets/images/uploads/projects/a-traditional-bengali-wedding__pmxlsjq67cot.jpg",
+      "assets/images/uploads/projects/a-traditional-bengali-wedding__pmxlsjq77h03.jpg",
+      "assets/images/uploads/projects/a-traditional-bengali-wedding__pmxlsjq8hfkw.jpg",
+      "assets/images/uploads/projects/a-traditional-bengali-wedding__pmxlsjq9ehn0.jpg",
+      "assets/images/uploads/projects/a-traditional-bengali-wedding__pmxlsjqa54a8.jpg",
+      "assets/images/uploads/projects/a-traditional-bengali-wedding__pmxlsjqaqwg4.jpg",
+      "assets/images/uploads/projects/a-traditional-bengali-wedding__pmxlsjqbetzx.jpg",
+      "assets/images/uploads/projects/a-traditional-bengali-wedding__pmxlsjqc9ulh.jpg",
+      "assets/images/uploads/projects/a-traditional-bengali-wedding__pmxlsjqd312q.jpg",
+      "assets/images/uploads/projects/a-traditional-bengali-wedding__pmxlsjqdqj1g.jpg"
     ],
     "story": [
       "Full ceremony production, from the stage build to the final send-off."
     ]
   },
   {
-    "title": "A Boat Celebration in Thailand",
+    "title": "Noris Boat Party",
     "venue": "Koh Phangan, Thiland",
     "date": "",
     "category": "International",
     "featured": true,
-    "cover": "assets/images/placeholder-07.svg",
+    "cover": "assets/images/uploads/projects/noris-boat-party__pmxlsi86ibcx.jpg",
     "images": [
-      "assets/images/placeholder-07.svg",
-      "assets/images/placeholder-04.svg",
-      "assets/images/placeholder-06.svg"
+      "assets/images/uploads/projects/noris-boat-party__pmxlsid4xp87.jpg"
     ],
     "story": [
       "Our first international event — a moonlit, LED-lit celebration in the Gulf of Thailand."
     ]
-  },
-  {
-    "images": [],
-    "title": "A Golden 50th",
-    "venue": "Dhaka",
-    "story": [
-      "A warm, gold-toned anniversary dinner for family spanning three generations."
-    ],
-    "category": "Birthday"
   }
 ]
