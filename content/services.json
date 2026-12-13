@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "title": "SIGNATURE EXPERIENCES",
+    "summary": "Beyond The Ordinary",
+    "description": [
+      "01 Live Singers",
+      "— Curated vocalists for ceremonies, holud and receptions.",
+      "02 Saxophone Artists",
+      "— Smooth, sophisticated atmosphere from a live sax performer.",
+      "03 Violin Performers",
+      "— Romantic strings to underscore your most intimate moments.",
+      "04 Fire Paan Station",
+      "— A theatrical, flame-lit twist on a classic Bengali tradition.",
+      "05 Live Caricature Artists",
+      "— Personalised takeaway art for every guest as they arrive.",
+      "06 Light & Laser Mapping",
+      "— Architectural projection mapping that transforms the venue."
+    ],
+    "image": "assets/images/uploads/services/signature-experiences__pmxlkxea26xb.jpg"
+  },
+  {
+    "title": "THE EXPERIENCE",
+    "summary": "How We Work With You",
+    "description": [
+      "Consultation We listen. To you, your family, your story and the way you want to feel on the day. Curation A bespoke creative direction: colour, mood, music, menu, every signature detail. Production Vendors, venue, logistics, we handle the entire orchestra so you can host, not manage. The Day A senior producer on-site. Calm, quiet command. You enjoy. We deliver."
+    ],
+    "image": "assets/images/uploads/services/the-experience__pmxll2wuu0fu.jpg"
+  }
+]
