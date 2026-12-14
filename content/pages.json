@@ -137,11 +137,11 @@
     ]
   },
   "services": {
-    "eyebrow": "What We Specialise In",
-    "title": "Our services",
+    "eyebrow": "How we work",
+    "title": "OUR SERVICES",
     "lead": "From the most intimate gatherings to grand-scale productions — our atelier handles every category of celebration with the same craftsmanship.",
-    "processEyebrow": "How we work",
-    "processTitle": "Our process",
+    "processEyebrow": "OUR SERVICES",
+    "processTitle": "What We Specialise In",
     "process": [
       {
         "title": "Weddings",
@@ -199,12 +199,12 @@
   },
   "contact": {
     "eyebrow": "Get in touch",
-    "title": "Let’s talk",
-    "lead": "Ready to start planning?\nVisit our Studio.",
+    "title": "Let's create something beautiful together.",
+    "lead": "Ready to start planning?\nVisit our Studio.\nWe accept a limited number of celebrations each year so that every couple receives the focus they deserve. To begin a conversation, reach out below.",
     "directTitle": "Reach us directly",
     "responseTime": "[e.g. within 24 hours]",
-    "formTitle": "Send an enquiry",
-    "formNote": "Book a call and tell us what you're picturing — we'll take it from there."
+    "formTitle": "WRITE TO US",
+    "formNote": "Book a call and tell us what you're picturing — we'll take it from there.\n"
   },
   "faq": {
     "eyebrow": "Questions",
