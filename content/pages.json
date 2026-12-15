@@ -221,13 +221,23 @@
     "members": [
       {
         "name": "Subah",
-        "role": "Event Designer",
+        "role": "CRM",
         "photo": "assets/images/uploads/pages/subah__pmxobwuv3oy3.png"
       },
       {
         "name": "Md. Tarek Miah",
         "role": "Event Execution Manager",
         "photo": "assets/images/uploads/pages/md-tarek-miah__pmxobwzzzfbe.png"
+      },
+      {
+        "name": "Hafsa",
+        "role": "Event Creative Lead",
+        "photo": "assets/images/uploads/pages/hafsa__pmxoc45ca9g2.png"
+      },
+      {
+        "name": "Al-Amin",
+        "role": "Event Executioner",
+        "photo": "assets/images/uploads/pages/al-amin__pmxoc4m6gc1w.png"
       }
     ],
     "showTeam": true,
