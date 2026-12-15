@@ -43,7 +43,9 @@
     OBJ('portfolioText', 'Portfolio page', 'Heading text of the Portfolio page. (Projects are under Content > Projects.)', 'portfolio', HERO().concat([T('allLabel', 'Label of the "show all" filter button', 'All'),
       SEP('Sister brands block'), TOG('showBrands', 'Show the sister brands block'), T('brandsEyebrow', 'Small label'), T('brandsTitle', 'Heading'), TA('brandsText', 'Intro paragraph', 3),
       { key: 'brands', label: 'Brands', type: 'list', item: 'Brand', tk: 'name', fields: [T('name', 'Brand name'), T('category', 'What they do', '', 'e.g. Invitations & Gifting'), TA('description', 'Short description', 3), { key: 'logo', label: 'Logo', type: 'image', alpha: true }, { key: 'link', label: 'Link (optional)', type: 'link' }] }])),
-    OBJ('teamText', 'Team page', 'Heading text of the Team page. (People are under Content > Team.)', 'team', HERO()),
+    OBJ('teamText', 'Team page', 'Heading text of the Team page. The founders are under Content > Team; the extra "Meet our team" block is edited here.', 'team', HERO().concat([
+      SEP('Meet our team block (below the founders)'), { key: 'showTeam', label: 'Show the "Meet our team" block', type: 'bool', def: false }, T('teamEyebrow', 'Small label'), T('teamTitle', 'Heading'), TA('teamText', 'Intro line (optional)', 2),
+      { key: 'members', label: 'Team members', type: 'list', item: 'Team member', tk: 'name', fields: [T('name', 'Name'), T('role', 'Designation'), { key: 'photo', label: 'Photo (square works best)', type: 'image' }] }])),
     OBJ('testimonialsText', 'Testimonials page', 'Heading text of the Testimonials page.', 'testimonials', HERO()),
     OBJ('faqText', 'FAQ page', 'Heading text of the FAQ page.', 'faq', HERO()),
     OBJ('contactText', 'Contact page', 'Texts of the Contact page. (Email, phone and address are under Site > Contact info.)', 'contact', HERO().concat([T('directTitle', 'Heading of the contact details'), T('responseTime', 'Response time', '', 'Shown with the contact details.'), T('formTitle', 'Heading of the enquiry area'), TA('formNote', 'Text of the enquiry area', 3)])),

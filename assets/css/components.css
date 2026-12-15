@@ -153,3 +153,10 @@
 a.brand-card { transition: border-color .25s ease, background-color .25s ease; }
 a.brand-card:hover, a.brand-card:focus-visible { border-color: var(--wb-gold); background: #F7EFE6; }
 a.brand-card:hover .brand-card__name { color: var(--color-accent); }
+
+/* Team page: meet our team */
+.crew__grid { display: grid; gap: var(--space-4) var(--space-3); grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 720px) { .crew__grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1000px) { .crew__grid { grid-template-columns: repeat(4, 1fr); } }
+.crew .avatar-img, .crew .avatar-ph { max-width: 180px; }
+.crew__name { font-size: 1.4rem; margin: 0.25rem 0 0; }

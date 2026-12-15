@@ -556,12 +556,27 @@ def build_portfolio():
                 '<div class="btn-row" style="margin-top:2rem"><a class="text-link" href="portfolio.html">All projects</a></div></div></section>'
         add(f"project-{PROJECT_SLUGS[i]}.html", pr.get("title") or "Project", (paras(pr.get("story")) or [pr.get("venue") or ""])[0], body + cta(), features=("gallery",))
 
+def crew_section(t):
+    """Optional "Meet our team" block on the Team page (content: pages.json > team > members). Switch: showTeam."""
+    if not t.get("showTeam"):
+        return ""
+    people = [m for m in (t.get("members") or []) if isinstance(m, dict) and ((m.get("name") or "").strip() or img_ok(m.get("photo")))]
+    if not people:
+        return ""
+    def card(m):
+        name = (m.get("name") or "").strip()
+        ph = img(m.get("photo"), name, cls="avatar-img") if img_ok(m.get("photo")) else '<div class="avatar-ph"></div>'
+        role = f'<p class="card__kicker">{e(m.get("role"))}</p>' if m.get("role") else ""
+        return f'<div class="crew__person">{ph}<h3 class="crew__name">{e(name)}</h3>{role}</div>'
+    return (f'<section class="section section--alt crew"><div class="container">{head(t.get("teamEyebrow"), t.get("teamTitle"), t.get("teamText"))}'
+            f'<div class="crew__grid" data-stagger="0.1">{"".join(card(m) for m in people)}</div></div></section>')
+
 def build_team():
     t = pg("team")
     def card(m):
         ph = img(m.get("photo"), m.get("name") or "", cls="avatar-img") if img_ok(m.get("photo")) else '<div class="avatar-ph"></div>'
         return f'<div>{ph}<h2 class="team__name">{e(m.get("name"))}</h2><p class="card__kicker">{e(m.get("role"))}</p><p>{e(m.get("bio"))}</p></div>'
-    body = page_hero(t.get("eyebrow"), t.get("title"), t.get("lead")) + f'<section class="section"><div class="container"><div class="grid grid--3" data-stagger="0.15">{"".join(card(m) for m in TEAM)}</div></div></section>' + cta()
+    body = page_hero(t.get("eyebrow"), t.get("title"), t.get("lead")) + f'<section class="section"><div class="container"><div class="grid grid--3" data-stagger="0.15">{"".join(card(m) for m in TEAM)}</div></div></section>' + crew_section(t) + cta()
     add("team.html", "Team", t.get("lead") or "Our team", body)
 
 def build_testimonials():
