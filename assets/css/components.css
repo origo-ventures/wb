@@ -138,3 +138,18 @@
 .site-footer__links a:hover { color: var(--wb-gold); }
 .site-footer__copy { margin: var(--space-4) 0 0; padding-top: var(--space-3); border-top: 1px solid rgba(251, 247, 242, 0.15); font-size: 0.82rem; color: rgba(251, 247, 242, 0.6); }
 @media (min-width: 860px) { .site-footer__row { flex-direction: row; justify-content: space-between; align-items: center; } }
+
+/* Portfolio: sister brands */
+.brands .section-head { max-width: 62rem; }
+.brands .section-head .lead { font-size: var(--fs-body); color: var(--color-text-soft); max-width: 60ch; }
+.brands__grid { display: grid; gap: var(--space-3); grid-template-columns: 1fr; margin-top: var(--space-4); }
+@media (min-width: 720px) { .brands__grid { grid-template-columns: repeat(3, 1fr); } }
+.brand-card { display: flex; flex-direction: column; align-items: center; text-align: center; padding: var(--space-4) var(--space-3); background: var(--wb-cream); border: 1px solid var(--color-border); color: inherit; text-decoration: none; }
+.brand-card__logo { display: flex; align-items: center; justify-content: center; width: 100%; height: 11rem; margin-bottom: var(--space-3); }
+.brand-card__logo img { max-width: 78%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.brand-card__name { font-size: 1.35rem; margin: 0; }
+.brand-card__cat { font-size: 0.75rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--wb-rose-text); margin: 0.6rem 0 0; }
+.brand-card__text { color: var(--color-text-soft); font-size: 0.95rem; margin: var(--space-2) 0 0; max-width: 32ch; }
+a.brand-card { transition: border-color .25s ease, background-color .25s ease; }
+a.brand-card:hover, a.brand-card:focus-visible { border-color: var(--wb-gold); background: #F7EFE6; }
+a.brand-card:hover .brand-card__name { color: var(--color-accent); }

@@ -40,7 +40,9 @@
       SEP('Process'), T('processEyebrow', 'Small label'), T('processTitle', 'Heading'),
       { key: 'process', label: 'Steps', type: 'list', item: 'Step', tk: 'title', fields: [T('title', 'Title'), TA('text', 'Text', 3)] }
     ])),
-    OBJ('portfolioText', 'Portfolio page', 'Heading text of the Portfolio page. (Projects are under Content > Projects.)', 'portfolio', HERO().concat([T('allLabel', 'Label of the "show all" filter button', 'All')])),
+    OBJ('portfolioText', 'Portfolio page', 'Heading text of the Portfolio page. (Projects are under Content > Projects.)', 'portfolio', HERO().concat([T('allLabel', 'Label of the "show all" filter button', 'All'),
+      SEP('Sister brands block'), TOG('showBrands', 'Show the sister brands block'), T('brandsEyebrow', 'Small label'), T('brandsTitle', 'Heading'), TA('brandsText', 'Intro paragraph', 3),
+      { key: 'brands', label: 'Brands', type: 'list', item: 'Brand', tk: 'name', fields: [T('name', 'Brand name'), T('category', 'What they do', '', 'e.g. Invitations & Gifting'), TA('description', 'Short description', 3), { key: 'logo', label: 'Logo', type: 'image', alpha: true }, { key: 'link', label: 'Link (optional)', type: 'link' }] }])),
     OBJ('teamText', 'Team page', 'Heading text of the Team page. (People are under Content > Team.)', 'team', HERO()),
     OBJ('testimonialsText', 'Testimonials page', 'Heading text of the Testimonials page.', 'testimonials', HERO()),
     OBJ('faqText', 'FAQ page', 'Heading text of the FAQ page.', 'faq', HERO()),

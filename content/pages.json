@@ -185,7 +185,34 @@
     "eyebrow": "Our Works",
     "title": "Portfolio",
     "lead": "",
-    "allLabel": "All"
+    "allLabel": "All",
+    "showBrands": true,
+    "brandsEyebrow": "Sister Brands",
+    "brandsTitle": "Connecting The Bridges",
+    "brandsText": "Wedding Berries is part of a curated portfolio of premium Bangladeshi brands. Together, they form a seamless ecosystem for every part of life's celebrations — from the invitation that announces the day, to the bridal glow, to the table you gather around.",
+    "brands": [
+      {
+        "logo": "assets/images/brands/the-paper-boutique.png",
+        "name": "The Paper Boutique",
+        "category": "Invitations & Gifting",
+        "description": "Bespoke design studio for minimal, elegant wedding cards, dalas, nikahnamas and bespoke gifts.",
+        "link": ""
+      },
+      {
+        "logo": "assets/images/brands/splendor-by-aneeka-bushra.png",
+        "name": "Splendor by Aneeka Bushra",
+        "category": "Salon & Bridal Makeover",
+        "description": "A refined salon experience and bridal makeover service designed for the modern Bangladeshi woman.",
+        "link": ""
+      },
+      {
+        "logo": "assets/images/brands/bheja-fry.png",
+        "name": "Bheja Fry",
+        "category": "Food & Beverage",
+        "description": "A Bangladeshi food brand established in 2017, rooted in the rich culinary traditions of Old Dhaka.",
+        "link": ""
+      }
+    ]
   },
   "team": {
     "eyebrow": "Our Team",

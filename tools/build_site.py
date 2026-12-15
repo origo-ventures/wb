@@ -510,6 +510,27 @@ def build_services():
         body += f'<section class="section"><div class="container"><div class="split"><div class="stack"><h2 data-anim="words">{e(sv.get("title"))}</h2>{ptags(sv.get("description"))}<p><a class="text-link" href="services.html">All services</a></p></div>{media(sv.get("image"))}</div></div></section>'
         add(f"service-{SERVICE_SLUGS[i]}.html", sv.get("title") or "Service", sv.get("summary") or "", body + cta())
 
+def brands_section(p):
+    """Sister brands block on the Portfolio page (content: pages.json > portfolio > brands)."""
+    items = [b for b in (p.get("brands") or []) if isinstance(b, dict) and ((b.get("name") or "").strip() or img_ok(b.get("logo")))]
+    if p.get("showBrands") is False or not items:
+        return ""
+    cards = ""
+    for b in items:
+        name = (b.get("name") or "").strip()
+        logo = f'<div class="brand-card__logo">{img(b.get("logo"), name)}</div>' if img_ok(b.get("logo")) else '<div class="brand-card__logo"></div>'
+        cat = f'<p class="brand-card__cat">{e(b.get("category"))}</p>' if b.get("category") else ""
+        desc = f'<p class="brand-card__text">{e(b.get("description"))}</p>' if b.get("description") else ""
+        inner = f'{logo}<h3 class="brand-card__name">{e(name)}</h3>{cat}{desc}'
+        href = (b.get("link") or "").strip()
+        if href:
+            ext = ' target="_blank" rel="noopener"' if href.lower().startswith("http") else ""
+            cards += f'<a class="brand-card" href="{e(link(href))}"{ext}>{inner}</a>'
+        else:
+            cards += f'<div class="brand-card">{inner}</div>'
+    return (f'<section class="section brands"><div class="container">{head(p.get("brandsEyebrow"), p.get("brandsTitle"), p.get("brandsText"))}'
+            f'<div class="brands__grid" data-stagger="0.12">{cards}</div></div></section>')
+
 def build_portfolio():
     p = pg("portfolio")
     cats, seen = [], set()
@@ -522,7 +543,7 @@ def build_portfolio():
         chips = '<div class="chips" role="group" aria-label="Filter projects"><button class="chip" type="button" data-filter="all" aria-pressed="true">' + e(p.get("allLabel") or "All") + "</button>" + \
                 "".join(f'<button class="chip" type="button" data-filter="{slugify(c)}" aria-pressed="false">{e(c)}</button>' for c in cats) + "</div>"
     grid = "".join(project_card(i, "h2") for i in range(len(PROJECTS)))
-    body = page_hero(p.get("eyebrow"), p.get("title"), p.get("lead")) + f'<section class="section"><div class="container">{chips}<div class="grid grid--3" data-stagger="0.1">{grid}</div></div></section>' + cta()
+    body = page_hero(p.get("eyebrow"), p.get("title"), p.get("lead")) + f'<section class="section"><div class="container">{chips}<div class="grid grid--3" data-stagger="0.1">{grid}</div></div></section>' + brands_section(p) + cta()
     add("portfolio.html", "Portfolio", p.get("lead") or "Our work", body, features=("gallery",))
     for i, pr in enumerate(PROJECTS):
         imgs = [x for x in (pr.get("images") or []) if img_ok(x)] or ([pr["cover"]] if img_ok(pr.get("cover")) else [])
