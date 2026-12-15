@@ -221,11 +221,13 @@
     "members": [
       {
         "name": "Subah",
-        "role": "Event Designer"
+        "role": "Event Designer",
+        "photo": "assets/images/uploads/pages/subah__pmxobwuv3oy3.png"
       },
       {
         "name": "Md. Tarek Miah",
-        "role": "Event Execution Manager"
+        "role": "Event Execution Manager",
+        "photo": "assets/images/uploads/pages/md-tarek-miah__pmxobwzzzfbe.png"
       }
     ],
     "showTeam": true,
