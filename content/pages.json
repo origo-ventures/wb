@@ -217,7 +217,20 @@
   "team": {
     "eyebrow": "Our Team",
     "title": "Meet The Founders",
-    "lead": "Two partners united by a shared vision: that every celebration deserves to be treated as a once-in-a-lifetime work of art.\nWho lead the entire Wedding Berries Team."
+    "lead": "Two partners united by a shared vision: that every celebration deserves to be treated as a once-in-a-lifetime work of art.\nWho lead the entire Wedding Berries Team.",
+    "members": [
+      {
+        "name": "Subah",
+        "role": "Event Designer"
+      },
+      {
+        "name": "Md. Tarek Miah",
+        "role": "Event Execution Manager"
+      }
+    ],
+    "showTeam": true,
+    "teamEyebrow": "Wedding Berries Team",
+    "teamTitle": "Meet Our Team"
   },
   "testimonials": {
     "eyebrow": "Kind words",
